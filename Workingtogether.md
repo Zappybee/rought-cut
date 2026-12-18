@@ -5,6 +5,7 @@ This file is the shared coordination log for AI contributors working in this rep
 ## Current work
 
 - **Primary owner:** `/root` is implementing the first app version in the local checkout at `work/rought-cut` on branch `codex/rough-cut-notes`.
+- **Published branch:** `codex/rough-cut-notes` is pushed to `origin`; the first app commit is `94d4510`.
 - **Goal:** A tiny native Windows notes app named **Rough Cut Notes**, with one editable note and exactly one visible **Save** button.
 - **Storage:** Save the note locally at `%LOCALAPPDATA%\Rough Cut Notes\note.txt`.
 - **Implementation:** One .NET WPF desktop project; no extra packages planned.
@@ -28,3 +29,4 @@ This file is the shared coordination log for AI contributors working in this rep
 - **2026-12-18 — `app_review`:** Read-only source review complete; suggested unsaved status and safer save replacement, now addressed by `/root`.
 - **2026-12-18 — `app_review`:** Read-only follow-up confirmed the status guard and temporary-file replacement have no obvious issues.
 - **2026-12-18 — `/root`:** Compiled the WPF project successfully with .NET SDK 11.0.101 (0 warnings, 0 errors). Build output is ignored under `bin/`.
+- **2026-12-18 — `/root`:** After the user requested a GitHub push, confirmed there was no competing remote branch and `origin/main` had not changed. Pushed `codex/rough-cut-notes` with commit `94d4510`.
