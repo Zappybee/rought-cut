@@ -14,7 +14,7 @@ The app reads and writes the note at `%LOCALAPPDATA%\Rough Cut Notes\note.txt`. 
 
 ## Windows download
 
-The **Build Windows app** GitHub Actions workflow creates a self-contained `RoughCutNotes-win-x64.zip` artifact for pushes to `main` and `codex/**`. Open the workflow run in GitHub Actions and download the artifact for the Windows x64 app.
+The **Build Windows app** GitHub Actions workflow creates a self-contained `RoughCutNotes-win-x64.zip` artifact for pushes to `main` and `codex/**`. Open the [Windows build runs](https://github.com/Zappybee/rought-cut/actions/workflows/build-windows.yml) and download the `RoughCutNotes-win-x64` artifact from a successful run.
 
 ## Project
 
