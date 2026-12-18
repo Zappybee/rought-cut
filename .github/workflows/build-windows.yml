@@ -10,14 +10,6 @@ on:
       - '**/*.xaml'
       - '**/*.csproj'
       - '.github/workflows/build-windows.yml'
-  pull_request:
-    branches:
-      - main
-    paths:
-      - '**/*.cs'
-      - '**/*.xaml'
-      - '**/*.csproj'
-      - '.github/workflows/build-windows.yml'
 
 permissions:
   contents: read
