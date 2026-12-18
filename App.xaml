@@ -1,0 +1,11 @@
+<Application x:Class="RoughCutNotes.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="InkBrush" Color="#28342D" />
+        <SolidColorBrush x:Key="MutedBrush" Color="#7D837D" />
+        <SolidColorBrush x:Key="ForestBrush" Color="#33483D" />
+        <SolidColorBrush x:Key="PaperBrush" Color="#F3F2EC" />
+    </Application.Resources>
+</Application>
