@@ -12,6 +12,10 @@ dotnet run --project .\RoughCutNotes.csproj
 
 The app reads and writes the note at `%LOCALAPPDATA%\Rough Cut Notes\note.txt`. Press **Save** to keep your changes; the note is loaded the next time the app opens.
 
+## Windows download
+
+The **Build Windows app** GitHub Actions workflow creates a self-contained `RoughCutNotes-win-x64.zip` artifact for pushes to `main` and `codex/**`. Open the workflow run in GitHub Actions and download the artifact for the Windows x64 app.
+
 ## Project
 
 The app uses WPF and the .NET desktop runtime. There are no third-party packages.
